@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sky Garden Terrace — Rooftop Event Terrace · Maldives</title>
+<meta name="description" content="Sky Garden Terrace is an intimate open-air rooftop venue in the Maldives for birthdays, anniversaries and the celebrations worth gathering for. Enquire about your date." />
+<meta name="theme-color" content="#121017" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Sky Garden Terrace — Rooftop Event Terrace" />
+<meta property="og:description" content="An intimate open-air terrace for the celebrations that matter. Birthdays, anniversaries, showers & private evenings under a Maldivian sky." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="SG2.jpg" />
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+<!-- mark JS-capable before first paint so reveal-hiding only applies with JS -->
+<script>document.documentElement.classList.add('js');</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ DECORATIVE SVG DEFS (mark reused via <use>) ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="sg-mark" viewBox="0 0 150 102">
+      <path id="sg-spark" d="M0,-7 Q1.1,-1.1 7,0 Q1.1,1.1 0,7 Q-1.1,1.1 -7,0 Q-1.1,-1.1 0,-7 Z" fill="currentColor" stroke="none"/>
+      <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="22" y1="78" x2="124" y2="78"/>
+        <path d="M42,78 V49 H61 V78"/>
+        <line x1="51.5" y1="49" x2="51.5" y2="78"/>
+        <path d="M61,78 V31 H74 V78"/>
+        <path d="M74,78 V57 H92 V64 H105 V78"/>
+      </g>
+      <use href="#sg-spark" transform="translate(99,29) scale(1.05)"/>
+      <use href="#sg-spark" transform="translate(116,45) scale(0.62)"/>
+      <g stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none">
+        <path d="M34,78 q-3,-9 -13,-12"/>
+        <path d="M27,72 q1.5,-5.5 7,-6.4 q-1.6,5.4 -7,6.4 Z" fill="currentColor" stroke="none"/>
+        <path d="M22.5,67 q4.4,-2.6 9.5,-1.1 q-4.4,3.4 -9.5,1.1 Z" fill="currentColor" stroke="none"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="Sky Garden Terrace home">
+    <svg class="brand__mark" viewBox="0 0 150 102" aria-hidden="true"><use href="#sg-mark"/></svg>
+    <span class="brand__type">
+      <span class="brand__name">Sky&nbsp;Garden</span>
+      <span class="brand__sub">Terrace</span>
+    </span>
+  </a>
+
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#terrace">The Terrace</a>
+    <a href="#occasions">Occasions</a>
+    <a href="#atmosphere">Atmosphere</a>
+    <a href="#space">The Space</a>
+    <a href="#enquire" class="nav__cta">Enquire</a>
+  </nav>
+
+  <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- mobile menu -->
+<div class="menu" id="mobileMenu" aria-hidden="true" inert>
+  <nav class="menu__links" aria-label="Mobile">
+    <a href="#terrace"><span class="menu__idx">01</span> The Terrace</a>
+    <a href="#occasions"><span class="menu__idx">02</span> Occasions</a>
+    <a href="#atmosphere"><span class="menu__idx">03</span> Atmosphere</a>
+    <a href="#space"><span class="menu__idx">04</span> The Space</a>
+    <a href="#enquire"><span class="menu__idx">05</span> Enquire</a>
+  </nav>
+  <div class="menu__foot">
+    <a href="tel:+9607940276">+960 794 0276</a>
+    <span>Evenings · by reservation</span>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__media">
+    <img src="SG2.jpg" alt="Sky Garden Terrace rooftop lounge glowing at golden hour" />
+    <div class="hero__scrim"></div>
+    <div class="hero__glow"></div>
+  </div>
+
+  <!-- drifting sparkles -->
+  <div class="sparks" aria-hidden="true">
+    <svg class="spark s1" viewBox="-8 -8 16 16"><use href="#sg-spark"/></svg>
+    <svg class="spark s2" viewBox="-8 -8 16 16"><use href="#sg-spark"/></svg>
+    <svg class="spark s3" viewBox="-8 -8 16 16"><use href="#sg-spark"/></svg>
+    <svg class="spark s4" viewBox="-8 -8 16 16"><use href="#sg-spark"/></svg>
+    <svg class="spark s5" viewBox="-8 -8 16 16"><use href="#sg-spark"/></svg>
+  </div>
+
+  <!-- self-drawing skyline behind headline -->
+  <svg class="hero__skyline" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path class="draw" d="M0,210 H1200"/>
+      <path class="draw" d="M120,210 V150 H190 V210"/>
+      <path class="draw" d="M190,210 V95 H240 V210"/>
+      <path class="draw" d="M240,210 V130 H300 V120 H360 V210"/>
+      <path class="draw" d="M470,210 V70 H520 V210"/>
+      <path class="draw" d="M520,210 V120 H575 V210"/>
+      <path class="draw" d="M700,210 V110 H760 V155 H820 V210"/>
+      <path class="draw" d="M880,210 V60 H928 V210"/>
+      <path class="draw" d="M928,210 V140 H1000 V210"/>
+      <path class="draw" d="M1000,210 V100 H1060 V210"/>
+    </g>
+  </svg>
+
+  <div class="hero__inner">
+    <p class="eyebrow reveal" data-d="1">Rooftop event terrace · Maldives</p>
+    <h1 class="hero__title">
+      <span class="reveal" data-d="2">Some celebrations</span>
+      <span class="reveal" data-d="3">deserve a little more <em>sky.</em></span>
+    </h1>
+    <p class="hero__lede reveal" data-d="4">
+      An intimate open-air terrace for birthdays, anniversaries and the moments worth
+      gathering for — wrapped in warm light and greenery, beneath an open Maldivian evening.
+    </p>
+    <div class="hero__cta reveal" data-d="5">
+      <a href="#enquire" class="btn btn--gold">Enquire about your date</a>
+      <a href="tel:+9607940276" class="btn btn--ghost">
+        <svg viewBox="0 0 24 24" class="btn__ico" aria-hidden="true"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+        +960 794 0276
+      </a>
+    </div>
+  </div>
+
+  <a href="#terrace" class="hero__scroll" aria-label="Scroll to content">
+    <span>Step up</span>
+    <span class="hero__scroll-line"></span>
+  </a>
+</section>
+
+<!-- ============ THE TERRACE ============ -->
+<section class="terrace section" id="terrace">
+  <div class="terrace__grid">
+    <div class="terrace__copy">
+      <p class="eyebrow reveal">The Terrace</p>
+      <h2 class="display reveal">Golden hour,<br><em>every hour after five.</em></h2>
+      <p class="lede reveal">
+        Above the rooftops, a quiet pergola opens to the sky. Warm light washes a timber wall,
+        a swing sways gently over the deck, and palms soften the edges. It is the kind of place
+        an evening slows down in — built for small, unforgettable gatherings rather than crowds.
+      </p>
+      <ul class="terrace__points">
+        <li class="reveal"><span class="dot"></span>Open-air pergola with soft, warm lighting</li>
+        <li class="reveal"><span class="dot"></span>A hanging swing seat &amp; lounge seating</li>
+        <li class="reveal"><span class="dot"></span>Greenery, rooftop views &amp; an unhurried mood</li>
+      </ul>
+      <a href="#enquire" class="link-arrow reveal">Plan your evening <span>&rarr;</span></a>
+    </div>
+
+    <figure class="terrace__media reveal">
+      <span class="frame-corner tl"></span><span class="frame-corner tr"></span>
+      <span class="frame-corner bl"></span><span class="frame-corner br"></span>
+      <img src="SG-seating.jpg" alt="White café-table seating set out across the rooftop terrace at dusk" loading="lazy" />
+      <figcaption>Set for the evening</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ OCCASIONS ============ -->
+<section class="occasions section" id="occasions">
+  <div class="section__head">
+    <p class="eyebrow reveal">Occasions</p>
+    <h2 class="display reveal">Made for the gatherings<br>that <em>matter.</em></h2>
+    <p class="lede center reveal">Whatever you're marking, the terrace dresses to suit it. A few of the evenings we host:</p>
+  </div>
+
+  <ol class="occ-list">
+    <li class="occ reveal"><span class="occ__n">01</span><span class="occ__t">Birthdays</span><span class="occ__d">Candlelit dinners to milestone bashes</span></li>
+    <li class="occ reveal"><span class="occ__n">02</span><span class="occ__t">Anniversaries</span><span class="occ__d">A private corner of sky, just for two — or twenty</span></li>
+    <li class="occ reveal"><span class="occ__n">03</span><span class="occ__t">Bridal &amp; Baby Showers</span><span class="occ__d">Soft, pretty afternoons into evenings</span></li>
+    <li class="occ reveal"><span class="occ__n">04</span><span class="occ__t">Engagements</span><span class="occ__d">Say it under the stars and the string lights</span></li>
+    <li class="occ reveal"><span class="occ__n">05</span><span class="occ__t">Intimate Dinners</span><span class="occ__d">Long-table suppers with friends &amp; family</span></li>
+    <li class="occ reveal"><span class="occ__n">06</span><span class="occ__t">Corporate Evenings</span><span class="occ__d">Launches, team nights &amp; relaxed mingling</span></li>
+    <li class="occ reveal"><span class="occ__n">07</span><span class="occ__t">Graduations</span><span class="occ__d">Toast the hard-won achievement in style</span></li>
+    <li class="occ reveal"><span class="occ__n">08</span><span class="occ__t">Your Own Idea</span><span class="occ__d">Tell us what you're dreaming up — we'll set the scene</span></li>
+  </ol>
+</section>
+
+<!-- ============ ATMOSPHERE ============ -->
+<section class="atmosphere section" id="atmosphere">
+  <div class="section__head">
+    <p class="eyebrow reveal">Atmosphere</p>
+    <h2 class="display reveal">The terrace, after the sun <em>slips away.</em></h2>
+  </div>
+
+  <div class="atmos-grid">
+    <figure class="atmos-card tall reveal">
+      <img src="SG2.jpg" alt="Warm-lit timber pergola wall with a hanging swing seat" loading="lazy" />
+      <figcaption>
+        <span class="atmos-card__k">The lounge</span>
+        <span class="atmos-card__v">Warm light, timber &amp; a swing that catches the breeze</span>
+      </figcaption>
+    </figure>
+
+    <figure class="atmos-card reveal">
+      <img src="SG-seating.jpg" alt="White café-table seating across the rooftop terrace" loading="lazy" />
+      <figcaption>
+        <span class="atmos-card__k">Sundown seating</span>
+        <span class="atmos-card__v">Café tables set beneath a softening sky</span>
+      </figcaption>
+    </figure>
+
+    <div class="atmos-quote reveal">
+      <svg class="quote-mark" viewBox="-8 -8 16 16" aria-hidden="true"><use href="#sg-spark"/></svg>
+      <p>“We don't decorate a room. We set an evening.”</p>
+      <span class="atmos-quote__by">Our quiet promise</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE SPACE ============ -->
+<section class="space section" id="space">
+  <div class="space__inner">
+    <div class="space__head">
+      <p class="eyebrow reveal">The Space</p>
+      <h2 class="display reveal">Everything set,<br>so you simply <em>arrive.</em></h2>
+      <p class="lede reveal">A turn-key open-air setting. Bring your people, your cake and your playlist — we'll have the rest glowing.</p>
+      <a href="#enquire" class="btn btn--gold reveal">Check your date</a>
+    </div>
+
+    <dl class="spec reveal">
+      <div class="spec__row"><dt>Setting</dt><dd>Open-air rooftop pergola</dd></div>
+      <div class="spec__row"><dt>Capacity</dt><dd>Up to 40 seated · 60 standing</dd></div>
+      <div class="spec__row"><dt>Lighting</dt><dd>Warm ambient &amp; accent lighting</dd></div>
+      <div class="spec__row"><dt>Feature</dt><dd>Hanging swing &amp; lounge seating</dd></div>
+      <div class="spec__row"><dt>Greenery</dt><dd>Potted palms &amp; planting throughout</dd></div>
+      <div class="spec__row"><dt>Sound</dt><dd>Music-ready — plug in your playlist</dd></div>
+      <div class="spec__row"><dt>Best for</dt><dd>Sunset &amp; evening celebrations</dd></div>
+      <div class="spec__row"><dt>Hours</dt><dd>From 5 PM till late, by reservation</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ ENQUIRY ============ -->
+<section class="enquire section" id="enquire">
+  <div class="enquire__grid">
+    <div class="enquire__intro">
+      <p class="eyebrow reveal">Reserve your evening</p>
+      <h2 class="display reveal">Tell us about your <em>celebration.</em></h2>
+      <p class="lede reveal">Share a few details and we'll come back with availability, options and a quote. No deposit to enquire — just the start of a good evening.</p>
+
+      <ul class="enquire__contact">
+        <li class="reveal">
+          <span class="ec__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+          </span>
+          <span><span class="ec__k">Call or WhatsApp</span><a href="tel:+9607940276">+960 794 0276</a></span>
+        </li>
+        <li class="reveal">
+          <span class="ec__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm.6 2L12 12l7.4-5z" fill="currentColor"/></svg>
+          </span>
+          <span><span class="ec__k">Email</span><a href="mailto:hello@skygardenterrace.mv?subject=Event%20enquiry">hello@skygardenterrace.mv</a></span>
+        </li>
+        <li class="reveal">
+          <span class="ec__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 4.5A2.5 2.5 0 1 0 12 11a2.5 2.5 0 0 0 0-4.5z" fill="currentColor"/></svg>
+          </span>
+          <span><span class="ec__k">Find us</span><span class="ec__plain">Greater Malé · Maldives</span></span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="enquire__formwrap reveal">
+      <form class="form" id="enquiryForm" novalidate>
+        <p class="form__legend">Fields marked <i aria-hidden="true">*</i> are required.</p>
+        <div class="form__row">
+          <label class="field">
+            <span class="field__label">Your name <i aria-hidden="true">*</i></span>
+            <input type="text" name="name" autocomplete="name" required placeholder="e.g. Aishath Ali" />
+          </label>
+          <label class="field">
+            <span class="field__label">Phone / WhatsApp <i aria-hidden="true">*</i></span>
+            <input type="tel" name="phone" autocomplete="tel" required placeholder="+960 7XX XXXX" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span class="field__label">Email <span class="field__opt">(optional)</span></span>
+          <input type="email" name="email" autocomplete="email" placeholder="you@email.com" />
+        </label>
+
+        <div class="form__row">
+          <label class="field">
+            <span class="field__label">Type of event <i aria-hidden="true">*</i></span>
+            <div class="select">
+              <select name="event" required>
+                <option value="" disabled selected hidden>Choose an occasion</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Bridal / Baby shower</option>
+                <option>Engagement</option>
+                <option>Intimate dinner</option>
+                <option>Corporate evening</option>
+                <option>Graduation</option>
+                <option>Something else</option>
+              </select>
+            </div>
+          </label>
+          <label class="field">
+            <span class="field__label">Guests <i aria-hidden="true">*</i></span>
+            <input type="number" name="guests" min="1" max="60" required placeholder="e.g. 20" />
+          </label>
+        </div>
+
+        <div class="form__row">
+          <label class="field">
+            <span class="field__label">Preferred date <i aria-hidden="true">*</i></span>
+            <input type="date" name="date" required />
+          </label>
+          <label class="field">
+            <span class="field__label">Time slot</span>
+            <div class="select">
+              <select name="slot">
+                <option value="" disabled selected hidden>When suits you?</option>
+                <option>Afternoon</option>
+                <option>Sunset (5–8 PM)</option>
+                <option>Evening (8–11 PM)</option>
+                <option>Night (after 11 PM)</option>
+                <option>Flexible</option>
+              </select>
+            </div>
+          </label>
+        </div>
+
+        <label class="field">
+          <span class="field__label">Tell us a little more <span class="field__opt">(optional)</span></span>
+          <textarea name="notes" rows="3" placeholder="Theme, catering, cake, decoration ideas — anything that helps us picture the night."></textarea>
+        </label>
+
+        <p class="form__err" id="formErr" role="alert" hidden>Please complete the highlighted fields.</p>
+
+        <button type="submit" class="btn btn--gold btn--block">Send enquiry</button>
+
+        <p class="form__alt">
+          Prefer to chat?
+          <a href="#" id="waLink" target="_blank" rel="noopener">Send your details on WhatsApp →</a>
+        </p>
+      </form>
+
+      <!-- success state -->
+      <div class="thanks" id="thanks" hidden>
+        <svg class="thanks__spark" viewBox="-8 -8 16 16" aria-hidden="true"><use href="#sg-spark"/></svg>
+        <h3>Your enquiry is on its way.</h3>
+        <p id="thanksMsg">Thank you — we've noted the details and will be in touch shortly to confirm availability.</p>
+        <a href="#" id="thanksWa" class="btn btn--gold" target="_blank" rel="noopener">Send it on WhatsApp too</a>
+        <button type="button" class="link-arrow" id="thanksReset">Make another enquiry <span>&rarr;</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__top">
+    <a href="#top" class="brand brand--foot" aria-label="Sky Garden Terrace home">
+      <svg class="brand__mark" viewBox="0 0 150 102" aria-hidden="true"><use href="#sg-mark"/></svg>
+      <span class="brand__type">
+        <span class="brand__name">Sky&nbsp;Garden</span>
+        <span class="brand__sub">Terrace</span>
+      </span>
+    </a>
+    <p class="footer__tag">Some celebrations deserve a little more sky.</p>
+  </div>
+
+  <div class="footer__cols">
+    <div class="footer__col">
+      <span class="footer__h">Visit</span>
+      <p>Greater Malé · Maldives</p>
+      <p>Evenings — 5 PM till late</p>
+      <p>By reservation</p>
+    </div>
+    <div class="footer__col">
+      <span class="footer__h">Reach us</span>
+      <p><a href="tel:+9607940276">+960 794 0276</a></p>
+      <p><a href="https://wa.me/9607940276" target="_blank" rel="noopener">WhatsApp us</a></p>
+      <p><a href="mailto:hello@skygardenterrace.mv">hello@skygardenterrace.mv</a></p>
+    </div>
+    <div class="footer__col">
+      <span class="footer__h">Explore</span>
+      <p><a href="#terrace">The Terrace</a></p>
+      <p><a href="#occasions">Occasions</a></p>
+      <p><a href="#enquire">Enquire</a></p>
+    </div>
+  </div>
+
+  <div class="footer__base">
+    <span>© <span id="year"></span> Sky Garden Terrace</span>
+    <span class="footer__make">Open evenings · by reservation</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
